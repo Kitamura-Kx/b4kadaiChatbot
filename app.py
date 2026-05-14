@@ -39,14 +39,14 @@ if prompt := st.chat_input("メッセージを入力してください"):
         st.markdown(prompt)
 
     history = [
-        {"role": m["role"], "parts": [m["content"]]}
+        {"role": "model" if m["role"] == "assistant" else m["role"], "parts": [m["content"]]}
         for m in st.session_state.messages[:-1]
     ]
     chat = model.start_chat(history=history)
 
     with st.chat_message("assistant"):
         try:
-            with st.spinner("考え中..."):
+            with st.spinner("かんがえちゅうやで..."):
                 response = chat.send_message(prompt)
                 reply = response.text
             st.markdown(reply)
