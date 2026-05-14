@@ -37,3 +37,9 @@ uv run streamlit run app.py
 ```
 
 ブラウザで http://localhost:8501 にアクセスしてください。
+
+## 公開URL
+
+以下のURLからどなたでもアクセスできます：
+
+https://b4kadaichatbot-mauypa7we6zvhee9ayodv3.streamlit.app/
